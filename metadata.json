@@ -1,0 +1,6 @@
+{
+  "name": "SketchAR",
+  "description": "Interactive 3D spatial sketchbook and augmented reality doodle playground.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

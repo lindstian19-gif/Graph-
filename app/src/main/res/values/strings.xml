@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">SketchAR</string>
+    <string name="handwritten_title">Watching Reality</string>
+    <string name="mode_paper">Paper</string>
+    <string name="mode_ar">Reality Cam</string>
+    <string name="gyro_on">Gyro On</string>
+    <string name="gyro_off">Gyro Off</string>
+    <string name="axes_toggle">Axes</string>
+    <string name="labels_toggle">Vision HUD</string>
+    <string name="flip_camera">Flip Camera</string>
+    <string name="reset_scene">Reset</string>
+    <string name="tool_interact">Play</string>
+    <string name="tool_draw">3D Ink</string>
+    <string name="tool_spawn">Add Phantom</string>
+    <string name="undo_stroke">Undo</string>
+    <string name="depth_label">Z-Depth</string>
+    <string name="wave_label">Wiggle</string>
+    <string name="camera_permission_title">Let Them Watch Reality</string>
+    <string name="camera_permission_desc">Allow camera access so the stick explorer, origin orb, and wavy phantoms can watch and react to movement and light in the real world.</string>
+    <string name="camera_permission_grant">Open Reality Camera</string>
+    <string name="camera_permission_stay_paper">Use Paper Mode</string>
+    <string name="hint_draw_ink">Draw anywhere to float ink at Z = %.1f</string>
+    <string name="hint_spawn_phantom">Tap anywhere in reality to drop a wavy phantom</string>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 3D Coordinate Axes inside 66dp safe zone -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,72 L30,30 M30,72 L78,72 M30,72 L74,34"
+        android:strokeColor="#FFF7E8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <!-- Y arrowhead -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M25.5,35 L30,29 L34.5,35"
+        android:strokeColor="#FFF7E8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <!-- X arrowhead -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M73,67.5 L79,72 L73,76.5"
+        android:strokeColor="#FFF7E8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <!-- Z arrowhead -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M68,34 L75,33 L73.5,40"
+        android:strokeColor="#FF7A59"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <!-- Wavy Phantom silhouette -->
+    <path
+        android:fillColor="#4DE2C2"
+        android:pathData="M62,72 C59,64 65,58 62,50 C59,42 66,38 71,40 C76,42 75,49 72,54 C69,59 73,65 71,72 Z" />
+    <!-- Smiling Origin Orb -->
+    <path
+        android:fillColor="#FF7A59"
+        android:pathData="M30,63 A9,9 0 1,1 29.99,63 Z" />
+    <path
+        android:fillColor="#192133"
+        android:pathData="M27,70 A1.2,1.2 0 1,1 26.99,70 Z M33,70 A1.2,1.2 0 1,1 32.99,70 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M26.5,73.5 Q30,77 33.5,73.5"
+        android:strokeColor="#192133"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
+    <!-- Stick explorer along Z axis -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M51,42 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 M51,46.5 L51,57 M45,51 L57,49 M51,57 L46,64 M51,57 L56,64"
+        android:strokeColor="#FFD166"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.6" />
+</vector>
